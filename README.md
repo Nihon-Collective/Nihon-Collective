@@ -1,16 +1,12 @@
-## Hi there 👋
+## Hello!
 
-<!--
-**Nihon-Collective/Nihon-Collective** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- I’m currently archiving possibly threatened manga apps due to Kakao taking many down.
+- I’m currently figuring out how to "resusitate" Kotatsu. We lost them on 4/11/2025.
+- I’m looking to collaborate with Koitharu, the Mihon developers, Keiyoushi and any others with knowledge/info in order to help store these apps forever.
+- I’m looking for help with Kotatsu's source code. I wish to create a modified version, where Kakao won't have a leg to stand on.
+- - This could be a Mihon-style external extention repo handler.
+- Ask me about my manga fascination. Barely a day goes by where I don't read some of my favourites.
+- How to reach me: mailto:nihonnollective@gmail.com (nihoncollective was taken)
+- Fun fact: I am currently reading Taika no Risei by Paru Itagaki.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+--> I am staying under the radar for now. I don't want Kakao going for me too, after all.
